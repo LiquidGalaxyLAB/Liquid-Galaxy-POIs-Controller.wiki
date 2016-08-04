@@ -5,3 +5,4 @@
 #View Poi
 #Rotate Poi
 ##Change Rotation Speed
+#Change Planet
