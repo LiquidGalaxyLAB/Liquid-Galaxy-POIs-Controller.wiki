@@ -7,4 +7,4 @@
 ##2.3. [Tools Screen](Tools-Screen)
 ##2.4. [LG Tasks Screen](LG-Tasks-Screen)  
 ##2.5. [Scan Beacon Screen](Scan-Beacon-Screen)  
-#3. [Contextual Menu](#Contextual Menu)
+#3. [Contextual Menu](#Contextual-Menu)
