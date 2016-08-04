@@ -1,5 +1,6 @@
 #Project Description
-It's an Android app that lets the user connect to one Liquid Galaxy system and send POIs and Tours. At the same tame, the app also lets to create, update and delete POIs, Tours and Categories.
+This Android application allows the user to seamlessly interact with a Liquid Galaxy System. Through the main screen, where the Pois are categorized, the user can either visit a concrete POI, enabling a circular view over it or go alongside a tour that contains a series of Pois.
+Bearing in mind the Liquid Galaxy Administrator point of view, this app allows to easily work with categories through a tree view of them, tours management, interact with the Liquid Galaxy (stop, relaunch,...), import Pois inside the application via file or via Physical Web Beacon as well as configure and execute the desired side applications that makes use of the Liquid galaxy Installation, such as FAED, DLP, VYD,...
 #User Flow
 ##[Search Screen](Search-Screen)
 ##[Tour Screen](Tour-Screen)
