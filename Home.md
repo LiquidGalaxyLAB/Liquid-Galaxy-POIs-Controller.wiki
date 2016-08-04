@@ -1,7 +1,7 @@
 Welcome to the Liquid-Galaxy-POIs-Controller wiki!
 #Project Description
 #User Flow
-[Search Screen](/Search-Screen)
+##[Search Screen](/Search-Screen)
 ##Tour Screen
 #Admin Flow
 ##Categories & POIS Screen
