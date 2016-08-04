@@ -5,11 +5,11 @@ It's an Android app that lets the user connect to one Liquid Galaxy system and s
 ##[Search Screen](Search-Screen)
 ##[Tour Screen](Tour-Screen)
 #Admin Flow
-##Categories & POIS Screen
-##Tours Screen
-##Tools Screen
-##LG Tasks Screen
-##Scan Beacon Screen
+##[Categories & POIS Screen](Categories-&-POIS-Screen)
+##[Tours Screen](Tours-Screen)
+##[Tools Screen](Tools-Screen)
+##[LG Tasks Screen](LG-Tasks-Screen)
+##[Scan Beacon Screen](Scan-Beacon-Screen)
 #Contextual Menu
 
 
