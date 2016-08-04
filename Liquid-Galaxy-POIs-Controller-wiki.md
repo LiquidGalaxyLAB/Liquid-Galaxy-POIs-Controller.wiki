@@ -9,7 +9,7 @@ It's an Android app that lets the user connect to one Liquid Galaxy system and s
 ##[Tools Screen](Tools-Screen)
 ##[LG Tasks Screen](LG-Tasks-Screen)
 ##[Scan Beacon Screen](Scan-Beacon-Screen)
-#Contextual Menu{anchor:contextual-menu}
+#Contextual Menu
 
 
 
