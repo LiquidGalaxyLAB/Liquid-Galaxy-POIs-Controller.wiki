@@ -1,5 +1,5 @@
 #Search
-![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/Search%20Screen1.png?raw=true)
+![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/SearchScreen.png?raw=true)
 ##By text
 To perform a text search, the user must write some value on the text field and press the magnifying glass button 
 ![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/searchBytext.png?raw=true)
