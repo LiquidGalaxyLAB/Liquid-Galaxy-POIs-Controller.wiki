@@ -6,10 +6,7 @@ Bearing in mind the Liquid Galaxy Administrator point of view, this app allows t
 ##[Tour Screen](Tour-Screen)
 #Contextual Menu
 ##Admin Authentication
-###Global Settings
-###Reset Data Base
-###Export Database to local storage
-###Logout
+##[Admin Contextual Menu](Admin-Menu)
 #Admin Flow
 ##[Categories & POIS Screen](Categories-&-POIS-Screen)
 ##[Tours Screen](Tours-Screen)
