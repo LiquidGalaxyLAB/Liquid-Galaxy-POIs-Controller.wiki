@@ -19,3 +19,5 @@ After a few seconds that allow the camera to move to the POI, the circular arrow
 ![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/rotationSpeed.png?raw=true)
 Once the rotation is being played, a dialog allows the user to change the rotation speed by incrementing it by 2 or by 4, or decrease it by two or by 4. When the user clicks the cancel button, the tour stops.
 #Change Planet
+![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/planets.png?raw=true)
+Finally, by clicking any of the globes that represents the Earth, the Moon and Mars, Liguig galaxy will change the displayed planet and its corresponding categories and POIS.
