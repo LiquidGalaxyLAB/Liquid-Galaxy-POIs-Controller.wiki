@@ -5,7 +5,7 @@ Bearing in mind the Liquid Galaxy Administrator point of view, this app allows t
 ##[Search Screen](Search-Screen)
 ##[Tour Screen](Tour-Screen)
 #Contextual Menu
-##Admin Authentication
+##[Admin Authentication](Admin-Authentication)
 ##[Admin Contextual Menu](Admin-Menu)
 #Admin Flow
 ##[Categories & POIS Screen](Categories-&-POIS-Screen)
