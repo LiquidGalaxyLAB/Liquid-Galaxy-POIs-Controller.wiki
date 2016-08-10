@@ -5,7 +5,7 @@ By clicking on the contextual menu on the top right corner of the screen, the co
 
 ![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/adminTools.png?raw=true)
 
-After that, a dialog will prompt for the administrative password and once entered, it will redirect to the administration section.
+After that, a dialog will prompt for the administrative password (by default: lg) and once entered, it will redirect to the administration section.
 
 ![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/AdminEnterPassword.png?raw=true)
   
