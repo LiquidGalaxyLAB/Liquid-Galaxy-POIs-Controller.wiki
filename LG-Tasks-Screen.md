@@ -3,7 +3,7 @@
 
 This screen allows the configuration of external projects that can be launched and displayed on a Liquid Galaxy Installation. This projects can be launched and stopped directly from this screen after they have been configured.
 
-To create a task, the administrator mist click the green addition icon. Then a dialog will be displayed. In this dialog, the administrator can configure:
+To create a task, the administrator must click the green addition icon. Then a dialog will be displayed. In this dialog, the administrator can configure its characteristics bearing in mind the available substitution variables that are shown on the top of the dialog through which can specify the Master IP, the server IP where the projects are located and in where should be launched and the port in which open the browser after the task was successfully launched.
 
 ![](https://github.com/LiquidGalaxyLAB/Liquid-Galaxy-POIs-Controller/blob/master/assets/newTask.png?raw=true)
 
